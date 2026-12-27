@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>carrot2333 · profile cover</title>
+<style>
+  /* ============ 1. 字体（本地文件，离线也能渲染） ============ */
+  @font-face{font-family:"GreatVibes";src:url("assets/GreatVibes.ttf") format("truetype")}
+
+  /* ============ 2. 配色（只想换色调就改这里） ============ */
+  :root{
+    --bg1:#FFF6FB; --bg2:#FFE3F0; --bg3:#FFF1EC; --bg4:#FBE4F6;  /* 背景四段渐变（草莓牛奶） */
+    --ink:#4A2038;            /* 主文字：名字（深莓） */
+    --ink-soft:#7B3F5E;       /* 副文字：标签行 */
+    --ink-meta:#B9789F;       /* 末行小字 */
+    --rule:#F2A6C6;           /* 细线 */
+    --pill-bg:rgba(255,247,251,.9);
+    --pill-bd:rgba(242,166,198,.55);
+    --pill-tx:#8C4A6B;
+    --term-bg:#3B1F31; --term-tx:#FCE4EF; --term-dim:#C08CA8; --term-acc:#FF9EBE;
+  }
+  html,body{margin:0;padding:0}
+  body{
+    width:1100px;height:320px;overflow:hidden;position:relative;
+    font-family:"Times New Roman",serif;
+    background:linear-gradient(118deg,var(--bg1) 0%,var(--bg2) 34%,var(--bg3) 62%,var(--bg4) 100%);
+  }
+  .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.72}
+  .b1{width:250px;height:250px;left:-80px;top:-70px;background:#FFD4E8}
+  .b2{width:190px;height:190px;left:230px;bottom:-100px;background:#FFC1DC}
+  .b3{width:150px;height:150px;right:180px;top:-60px;background:#FFE7B2}
+
+  /* ============ 3. 左侧文字块 ============ */
+  .txt{position:absolute;left:60px;top:28px;width:560px}
+  .over{font-size:12px;letter-spacing:4px;color:var(--ink-meta);margin-bottom:22px}
+  h1{margin:0;font-family:"GreatVibes","Snell Roundhand",cursive;font-weight:400;
+     font-size:100px;line-height:.94;color:var(--ink)}
+  .rule{width:96px;height:2px;background:var(--rule);margin:18px 0 12px}
+  .tag{font-size:21px;color:var(--ink-soft);letter-spacing:5px}
+  .pills{margin-top:16px;display:flex;gap:8px}
+  .pill{font-size:15px;color:var(--pill-tx);background:var(--pill-bg);
+        border:1px solid var(--pill-bd);border-radius:999px;padding:6px 13px;letter-spacing:.5px}
+  .meta{margin-top:18px;font-size:16px;letter-spacing:2px;color:var(--ink-meta)}
+  .meta i{display:inline-block;width:22px;height:1px;background:var(--rule);vertical-align:5px;margin-right:10px}
+
+  /* ============ 4. 右侧终端卡 ============ */
+  .term{position:absolute;right:34px;top:58px;width:420px;border-radius:14px;overflow:hidden;
+        background:var(--term-bg);box-shadow:0 16px 32px rgba(160,80,115,.24);
+        transform:rotate(-2.2deg);border:5px solid #fff}
+  .bar{height:30px;background:#4A2439;display:flex;align-items:center;gap:6px;padding:0 12px}
+  .dot{width:9px;height:9px;border-radius:50%}
+  .d1{background:#FF8FB4}.d2{background:#FFD166}.d3{background:#C9A6E8}
+  .path{margin-left:6px;font-family:"SF Mono",Menlo,monospace;font-size:10px;color:#C08CA8;letter-spacing:1px}
+  .body{padding:14px 16px 18px;font-family:"SF Mono",Menlo,monospace;font-size:15px;
+        line-height:1.68;color:var(--term-tx);letter-spacing:0}
+  .pr{color:var(--term-dim)}
+  .cmd{color:#FFF2F8}
+  .cur{display:inline-block;width:7px;height:14px;background:var(--term-acc);
+       vertical-align:-2px;margin-left:2px;animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .out{margin-top:8px}
+  .out div{white-space:pre}
+  .k{color:var(--term-acc)}
+
+  /* ============ 5. 小装饰（胡萝卜） ============ */
+  .carrot{position:absolute;left:576px;top:258px;transform:rotate(-12deg);opacity:1}
+  .spark{position:absolute;left:536px;top:44px;opacity:.9}
+</style></head><body>
+<script>
+/* ============ 改文案只动这里 ============ */
+const CFG = {
+  overline : "GITHUB · SINCE 2023",
+  name     : "Carrot",                 /* 花体大名字，建议用 handle 的主体 */
+  tagline  : "LOCAL LLM · LINGUISTICS · SYSTEMS",
+  pills    : ["AI & Systems", "Linguistics", "Hardware", "Game Design"],
+  meta     : "github.com/carrot2333　·　Debian / Arch　·　Deutsch B1",
+  termPath : "carrot@arch ~",
+  termCmd  : "whoami --short",
+  termOut  : [
+    "<span class='k'>local LLM</span> · agents · pipelines",
+    "IPA · phonology · conlangs",
+    "nodes · NPU · image sensors",
+    "Deutsch B1 · card games"
+  ]
+};
+</script>
+
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<div class="txt">
+  <div class="over" id="over"></div>
+  <h1 id="name"></h1>
+  <div class="rule"></div>
+  <div class="tag" id="tag"></div>
+  <div class="pills" id="pills"></div>
+  <div class="meta"><i></i><span id="meta"></span></div>
+</div>
+
+<svg class="spark" width="26" height="26" viewBox="0 0 24 24">
+  <path d="M12 1.5 L14 9.4 L22 11.5 L14 13.6 L12 21.5 L10 13.6 L2 11.5 L10 9.4 Z"
+        fill="#FFB4D0" stroke="#FF9EBE" stroke-width=".8"/>
+</svg>
+
+<svg class="carrot" width="46" height="46" viewBox="0 0 64 64">
+  <g stroke="#8FA980" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M32 19 C29 13 27 9 24 6"/>
+    <path d="M32 19 C35 13 37 9 40 6"/>
+    <path d="M32 19 L32 5"/>
+  </g>
+  <path d="M22 20 C26 18 38 18 42 20 C44 27 35 45 32 53 C29 45 20 27 22 20 Z"
+        fill="#E8A25E" stroke="#CF8A48" stroke-width="1.4"/>
+  <g stroke="#CF8A48" stroke-width="1.1" opacity=".65">
+    <path d="M26 27 H38"/><path d="M27 33 H37"/><path d="M30 39 H34"/>
+  </g>
+</svg>
+
+<div class="term">
+  <div class="bar"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="path" id="tpath"></span></div>
+  <div class="body">
+    <div><span class="pr" id="pr"></span> <span class="cmd" id="cmd"></span><span class="cur"></span></div>
+    <div class="out" id="out"></div>
+  </div>
+</div>
+
+<script>
+  document.getElementById("over").textContent  = CFG.overline;
+  document.getElementById("name").textContent  = CFG.name;
+  document.getElementById("tag").textContent   = CFG.tagline;
+  document.getElementById("pills").innerHTML   = CFG.pills.map(p=>`<span class="pill">${p}</span>`).join("");
+  document.getElementById("meta").textContent  = CFG.meta;
+  document.getElementById("tpath").textContent = "/carrot2333";
+  document.getElementById("pr").textContent    = CFG.termPath + " %";
+  document.getElementById("cmd").textContent   = CFG.termCmd;
+  document.getElementById("out").innerHTML     = CFG.termOut.map(l=>`<div>${l}</div>`).join("");
+</script>
+</body></html>
