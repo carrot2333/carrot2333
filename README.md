@@ -1,59 +1,64 @@
 <p align="center">
-  <img src="assets/cover.png" width="100%" alt="carrot2333 — local LLM · linguistics · systems">
+  <img src="./assets/cover.png" alt="carrot2333 — Models, languages, silicon & strategy games" width="100%" />
 </p>
 
-I run models locally, study how writing works, and take apart hardware and card games.
+Curious builder and tinkerer exploring local LLM systems, comparative linguistics, semiconductor architecture, and strategy game mechanics — across macOS, Linux, FreeBSD, and Windows.
 
-<p><br><img src="assets/head/research.png" height="54" alt="Research"></p>
+<p>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/head/areas-of-interest-dark.png">
+    <img src="./assets/head/areas-of-interest.png" height="52" alt="Areas of Interest">
+  </picture>
+</p>
 
-`01` **AI & Systems**  
-Running and evaluating local LLMs, building agent workflows, and wiring up image and video generation pipelines.
+- **AI & Systems** — Running and evaluating local LLMs, designing AI agent workflows, and experimenting with AI image and video generation pipelines.
+- **Linguistics & Phonology** — The International Phonetic Alphabet (IPA), comparative linguistics, writing systems, and constructed languages (e.g., Lojban, Ithkuil).
+- **Hardware & Microarchitecture** — Semiconductor process nodes, lithography equipment, CPU/NPU architectures, and mobile image sensors.
+- **Strategy Game Mechanics** — Card balance tuning and asymmetric chess variant design.
 
-`02` **Linguistics & Phonology**  
-IPA, comparative linguistics, writing systems, and constructed languages such as Lojban and Ithkuil.
+<p>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/head/skills-and-foundations-dark.png">
+    <img src="./assets/head/skills-and-foundations.png" height="52" alt="Skills & Foundations">
+  </picture>
+</p>
 
-`03` **Hardware & Microarchitecture**  
-Semiconductor process nodes, lithography equipment, CPUs and NPUs, phone image sensors.
+- **Languages & Core Academics** — German (`B1`), with foundational knowledge in mathematics, physics, chemistry, and computer science.
+- **Cross-Platform Systems** — Environment setup and configuration across macOS, Debian / Arch Linux, FreeBSD, and Windows, including virtual machines, containers, and custom network routing rules.
+- **Development & AI** — Local model deployment, API integration, programming fundamentals, and workflow automation.
+- **Game Design & Analysis** — Deck building, cost-curve calculations, and rule design.
 
-`04` **Game Mechanics**  
-Card balance numbers, asymmetric chess variants.
+<p>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/head/tools-and-environment-dark.png">
+    <img src="./assets/head/tools-and-environment.png" height="52" alt="Tools & Environment">
+  </picture>
+</p>
 
-<p><br><img src="assets/head/skills.png" height="54" alt="Skills"></p>
+| Category | Stack |
+| :--- | :--- |
+| **Platforms** | `macOS` `Debian` `Arch Linux` `FreeBSD` `Windows` |
+| **AI & Dev** | `Ollama` `LM Studio` `OpenRouter` `Google AI Studio` `ComfyUI` `VSCodium` `Docker` `Homebrew` |
+| **Study & Notes** | `Anki` `Wolfram Alpha` `Desmos` `MolView` `Calibre` `Goodnotes` |
+| **Privacy & Daily** | `LibreWolf` `ProtonMail` `VMware Fusion` `UTM` `Clash Verge` |
 
-`01` **German & Foundations**  
-German at B1; maths, physics, chemistry and computer science fundamentals.
+<p>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/head/games-dark.png">
+    <img src="./assets/head/games.png" height="52" alt="Games">
+  </picture>
+</p>
 
-`02` **Cross-platform Setup**  
-macOS, Debian and Arch Linux, FreeBSD, Windows; virtual machines, containers, custom routing rules.
-
-`03` **Dev & AI**  
-Local model deployment, API integration, scripting, workflow building.
-
-`04` **Game Design & Analysis**  
-Deck building, cost curves, rules design.
-
-<p><br><img src="assets/head/tools.png" height="54" alt="Toolset"></p>
-
-`01` **AI & Development**  
-`Ollama` `LM Studio` `OpenRouter` `Google AI Studio` `ComfyUI` `VSCodium` `Docker` `Homebrew`
-
-`02` **Study & Notes**  
-`Anki` `Wolfram Alpha` `Desmos` `MolView` `Calibre` `Goodnotes`
-
-`03` **Privacy & Daily**  
-`LibreWolf` `ProtonMail` `VMware Fusion` `UTM` `Clash Verge`
-
-<p><br><img src="assets/head/games.png" height="54" alt="Games"></p>
-
-`01` **Cards & Strategy**  
-*Hearthstone*, *Slay the Spire 1 & 2*, *Clash Royale*, *Clash of Clans*, *Plants vs. Zombies* / *Plants vs. Zombies Heroes*
-
-`02` **Sandbox & Adventure**  
-*Minecraft* (Hypixel SkyBlock / The Pit, 2b2t), *Cyberpunk 2077*, *Pokémon*
-
-`03` **Chess & Rhythm**  
-Chess, mostly on Lichess, plus assorted fantasy variants; *Arcaea*
+| Genre | Titles |
+| :--- | :--- |
+| **Card & Strategy** | *Hearthstone* · *Slay the Spire 1 & 2* · *Clash Royale* · *Clash of Clans* · *Plants vs. Zombies* / *Plants vs. Zombies Heroes* |
+| **Sandbox & Adventure** | *Minecraft* (Hypixel SkyBlock / The Pit, 2b2t) · *Cyberpunk 2077* · *Pokémon* series |
+| **Board & Rhythm** | Chess (Lichess / fairy variants) · *Arcaea* |
 
 ---
 
-<p align="center">github.com/carrot2333　·　since 2023</p>
+<p align="center"><sub>Open to discussing local AI, conlangs, silicon, or weird chess variants.</sub></p>
